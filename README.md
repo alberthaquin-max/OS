@@ -1,0 +1,2 @@
+# ORA
+os transversal 
