@@ -1,2 +1,2 @@
-# ORA
+# OS
 os transversal 
